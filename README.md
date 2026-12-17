@@ -16,6 +16,10 @@ There exists (commercial) software that does this on Windows
 but it requires admin rights to install which I did not have.
 (I used Scoop, which doesn't need admin rights, to install AutoHotkey)
 
+Nowadays Microsoft's free PowerToys can do this as well: set the
+activation key of [Quick Accent](https://learn.microsoft.com/windows/powertoys/quick-accent)
+to "Press and hold the letter".
+
 Note that Windows often doesn't know where the active cursor is so
 this script defaults to center of active window if not found.
 
